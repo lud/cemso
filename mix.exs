@@ -21,14 +21,14 @@ defmodule Cemso.MixProject do
   defp deps do
     [
       # App
-      {:req, "~> 0.5.0"},
-      {:kota, "~> 0.1.0"},
+      {:req, "~> 0.5"},
+      {:kota, "~> 0.1"},
       {:cli_mate, "~> 0.8"},
-      {:tz, "~> 0.28.1"},
+      {:tz, "~> 0.28"},
 
       # Test
       {:bypass, "~> 2.1", only: :test},
-      {:briefly, "~> 0.5.1"},
+      {:briefly, "~> 0.5"},
 
       # Dev
       {:ex_doc, ">= 0.0.0"},
